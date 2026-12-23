@@ -112,7 +112,7 @@ Key timing breakdowns from the two runs:
 | `LICENSE` SHA-256 | `cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30` (verbatim Apache-2.0) |
 | `con-ron` binary SHA-256 | `7465bff67f9fdb1313bae4ad3cd32a876b8271bd09143e28c78ed452649fa6b3` |
 | `lean-sha256` (25 Lean files) | `4b9a10293f457c889a7c55b580159483c9a107186a65333a44976e6acfc4a597` |
-| `inputs-sha256` (36 verification inputs) | `db5af7df10c11be027a59e080d98a68335dcb2ea728f4f36ffb7f05a6a1f4a7d` |
+| `inputs-sha256` (36 verification inputs) | `4ebf44843973179f6e52d8bd4d2f5ed06a0bc5547a9339567ccf6bca06ecd90e` |
 | Lean source inventory | 25 files, 51,476 physical lines, 2,017,674 bytes; all start with `module`; longest file [BH/PairedPaths.lean](../BH/PairedPaths.lean) (4,143 lines) |
 | `Challenge.lean` | 298 physical lines, 15,315 bytes; sole import `public import Mathlib` |
 
@@ -124,7 +124,7 @@ support files (`.github/workflows/palomar-preflight.yml`, `CITATION.cff`,
 and `scripts/verify.sh`). Documentation, logs, and `.gitignore` are excluded
 from `inputs-sha256`.
 
-The complete standalone repository occupies **46 files and 2,209,777 bytes
+The complete standalone repository occupies **46 files and 2,211,414 bytes
 (2.11 MiB)** (exact byte count checked by `python3 -B scripts/check.py --manifest`),
 well below Palomar's 500 MiB public-checkout limit. The earlier `Project size
 2199510 bytes` and `inputs-sha256 f4859f3a...` lines in
@@ -138,13 +138,13 @@ Lean source files (`lean-sha256`), `scripts/verify.sh`, `scripts/compare.sh`,
 `lean-toolchain` remain byte-for-byte unchanged, and `scripts/check.py` metadata,
 source, and manifest audits pass on the current files.
 
-The initial commit also carries a `Source-Manifest-SHA256` trailer recording
+Each release commit carries a `Source-Manifest-SHA256` trailer recording
 the raw byte-for-byte digest of all release files outside `.git` and `.lake`.
 On a clean checkout, the commands below print the recorded trailer and
 recompute it:
 
 ```sh
-git log --max-parents=0 --format='%(trailers:key=Source-Manifest-SHA256,valueonly)'
+git log -1 --format='%(trailers:key=Source-Manifest-SHA256,valueonly)'
 python3 -B - <<'PY'
 import sys
 sys.path.insert(0, "scripts")

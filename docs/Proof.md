@@ -84,7 +84,10 @@ identifies `hop` with $b_x^\dagger b_y$, shows that `hop N x x` is the diagonal
 number operator $n_x$, and verifies the canonical bosonic commutation relations
 with unrestricted local occupations $0, \ldots, N$. The $N = 0$ sector is
 included in the structural theorems, while physical statements dividing by $N$
-impose $N > 0$.
+impose $N > 0$ (and in [`BH.cooling`](../Solution.lean#L132), which quantifies
+over all $N \in \mathbb N$, the physical condensate-fraction cooling claim
+applies to $N > 0$, whereas at $N = 0$ Lean's $0 / 0 = 0$ convention returns
+`q L 0 g T = 0` identically for all $T$).
 
 Strict positivity and simplicity of the ground state follow from
 [configuration-graph connectivity](../BH/Equilibrium.lean#L277) and the
@@ -629,8 +632,14 @@ in every coordinate direction $j$.
 
 ## 10. Zero temperature, thermodynamic limits, and bulk optical spectra
 
-* **Cooling at fixed volume.** [`cooling`](../Solution.lean#L132) sends
-  $\beta \to \infty$ at fixed $(L, N)$. Shifting eigenvalues relative to the
+* **Cooling at fixed volume.** For $N > 0$ at fixed $(L, N)$,
+  [`cooling`](../Solution.lean#L132) sends $\beta \to \infty$ to recover the
+  zero-temperature values of $q_0$, $\gamma_{xy}^{(1)}$, $\Upsilon_{j,\ell}/t$,
+  and $D_{j,\ell}$ (the Lean statement quantifies over all $N \in \mathbb N$; in
+  the vacuum sector $N = 0$, the denominator of `q` vanishes and Lean's
+  $0 / 0 = 0$ convention makes `q L 0 g T = 0` identically at every temperature,
+  so the condensate-fraction clause there is convergence of the constant default
+  value $0$). Shifting eigenvalues relative to the
   ground energy $E_0$, simplicity of the ground level implies
   $\beta e^{-\beta(E_i - E_0)} \to 0$ for every excited level while the ground
   diagonal current element vanishes, so the
