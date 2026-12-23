@@ -1,0 +1,127 @@
+Started 2026-12-23T09:54:24.215610Z
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+All 9 pinned dependencies clean. Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
+Challenge.lean 298 lines, 15315 bytes, 17 independent statements.
+Project size 2199510 bytes, 25 Lean files.
+Longest Lean source 4143 lines.
+Solution reaches 22 modules with at most two independent builds.
+Lean files: 25. Verification inputs: 36.
+lean-sha256        4b9a10293f457c889a7c55b580159483c9a107186a65333a44976e6acfc4a597
+inputs-sha256      f4859f3ac3154790cf6622488f3d5839301f1c6a3bf126863b9bbb0938a6302c
+Up to 2 worker(s), one thread per Lean worker, PYTHONHASHSEED=0.
+Starting cached Mathlib preflight
+All targets up-to-date (18249 jobs).
+Completed cached Mathlib preflight in 30.14 s
+Build directory: .lake/verify-_g0x3lnb
+Starting Challenge
+⚠ [18250/18252] Built Challenge (16s)
+warning: Challenge.lean:140:8: declaration uses `sorry`
+warning: Challenge.lean:148:8: declaration uses `sorry`
+warning: Challenge.lean:159:8: declaration uses `sorry`
+warning: Challenge.lean:167:8: declaration uses `sorry`
+warning: Challenge.lean:177:8: declaration uses `sorry`
+warning: Challenge.lean:187:8: declaration uses `sorry`
+warning: Challenge.lean:200:8: declaration uses `sorry`
+warning: Challenge.lean:210:8: declaration uses `sorry`
+warning: Challenge.lean:221:8: declaration uses `sorry`
+warning: Challenge.lean:232:8: declaration uses `sorry`
+warning: Challenge.lean:239:8: declaration uses `sorry`
+warning: Challenge.lean:245:8: declaration uses `sorry`
+warning: Challenge.lean:253:8: declaration uses `sorry`
+warning: Challenge.lean:259:8: declaration uses `sorry`
+warning: Challenge.lean:270:8: declaration uses `sorry`
+warning: Challenge.lean:279:8: declaration uses `sorry`
+warning: Challenge.lean:292:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Completed Challenge in 42.10 s
+Starting Solution
+✔ [18249/18275] Built BH.ChoicesOfPaths (96s)
+✔ [18252/18294] Built BH.Model (33s)
+✔ [18254/18294] Built BH.Equilibrium (31s)
+✔ [18256/18294] Built BH.TwoTime (35s)
+✔ [18258/18294] Built BH.KineticControl (36s)
+✔ [18260/18294] Built BH.Sectors (22s)
+✔ [18262/18294] Built BH.LocalDensity (25s)
+✔ [18264/18294] Built BH.Reserves (30s)
+✔ [18265/18294] Built BH.PathTrace (47s)
+✔ [18268/18294] Built BH.Exposure (73s)
+✔ [18270/18294] Built BH.Pins (77s)
+✔ [18272/18294] Built BH.TaggedGas (56s)
+✔ [18273/18294] Built BH.TagTests (54s)
+✔ [18276/18294] Built BH.ReplacementCosts (59s)
+✔ [18278/18294] Built BH.PairedPaths (115s)
+✔ [18280/18294] Built BH.Coupling (35s)
+✔ [18282/18294] Built BH.Grid (21s)
+✔ [18284/18294] Built BH.Routes (37s)
+✔ [18286/18294] Built BH.Displacements (39s)
+✔ [18288/18294] Built BH.Winding (28s)
+✔ [18290/18294] Built BH.Observables (26s)
+✔ [18292/18294] Built Solution (33s)
+Build completed successfully (18294 jobs).
+Completed Solution in 1047.12 s
+'BH.nonvacuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.cubic_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.ground_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.one_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.peierls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.responses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.optics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.linear_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.cooling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.uniform_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.density_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.unit_filling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.unit_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BH.bulk_optical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.nonvacuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.cubic_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.ground_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.one_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.peierls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.responses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.optics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.linear_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.cooling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.uniform_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.density_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.unit_filling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.unit_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.bulk_optical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 17 public and 17 independently restated goals.
+Starting module, declaration and interface audit
+Checked module inventory for all 22 solution modules.
+Solution checked all 8068 kernel declarations, including 6382 theorems and 1513 definitions.
+Exact theorem types agree for all 17 statement slots.
+Challenge model checked all 49 kernel declarations, including 8 theorems and 41 definitions.
+All 42 named model declarations agree.
+Local interface diagnostic only. No export or kernel replay.
+comparator.json declarations and dependencies match for 17 targets
+Completed module, declaration and interface audit in 331.06 s
+All local Lean checks passed in 1533.45 seconds.
+     1533.82 real       393.12 user       196.52 sys
+          2908815360  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             9483062  page reclaims
+             6181464  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+              545905  voluntary context switches
+            11820319  involuntary context switches
+          2022480170  instructions retired
+           827564589  cycles elapsed
+            17596896  peak memory footprint
+verify.sh exit code: 0
+Finished 2026-12-23T10:19:58.054535Z

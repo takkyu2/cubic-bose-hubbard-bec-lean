@@ -1,0 +1,13 @@
+UTC at line receipt | monotonic seconds from compare launch | event
+2026-12-23T10:20:00.460752Z | 2.403941 | Building Challenge
+2026-12-23T10:23:13.826353Z | 195.768541 | Exporting from Challenge
+2026-12-23T10:23:13.827135Z | 195.769365 | Building Solution
+2026-12-23T10:28:24.943386Z | 506.884024 | Exporting from Solution
+2026-12-23T10:28:24.944582Z | 506.885262 | Running con-ron kernel on solution
+2026-12-23T10:29:59.053901Z | 600.993982 | con-ron: accepted 65031 declarations (--verified)
+2026-12-23T10:30:00.236177Z | 602.176335 | con-ron kernel accepts the solution
+2026-12-23T10:30:00.236513Z | 602.176718 | Running Lean default kernel on solution
+2026-12-23T10:35:43.397397Z | 945.335597 | Lean default kernel accepts the solution
+2026-12-23T10:35:43.401189Z | 945.339685 | Your solution is okay!
+con-ron between log markers: 95.291073 s
+Lean default between log markers: 343.158879 s

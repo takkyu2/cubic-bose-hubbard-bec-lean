@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BH.nonvacuity",
+    "BH.cubic_model",
+    "BH.canonical",
+    "BH.ground_state",
+    "BH.one_body",
+    "BH.peierls",
+    "BH.responses",
+    "BH.optics",
+    "BH.linear_response",
+    "BH.cooling",
+    "BH.ideal",
+    "BH.uniform_order",
+    "BH.quantitative",
+    "BH.density_limit",
+    "BH.unit_filling",
+    "BH.unit_limit",
+    "BH.bulk_optical"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

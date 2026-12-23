@@ -1,0 +1,27 @@
+PalomarSubmission da3848c7ad9afbcc0b500209447885d2578bd38a Python 3.12.3 PyYAML 6.0.2
+v0.4 original substantive-development {'arxiv': ['math-ph', 'cond-mat.stat-mech'], 'msc2020': ['82B10', '82B20']}
+17 targets 3 standard axioms
+LICENSE cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+Lean v4.36.0 registry con-ron v4.37.0-rc2
+9 pinned packages leanprover-community/mathlib4 fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+25 Lean modules, largest 4143 lines
+Challenge imports Mathlib 298 lines 15315 bytes
+Static checks passed.
+
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [arm64-darwin20]
+Bundler version 2.7.2
+Licensee 10.0.0
+PalomarSubmission detect_spdx_identifier LICENSE Apache-2.0
+
+con-ron sha256 7465bff67f9fdb1313bae4ad3cd32a876b8271bd09143e28c78ed452649fa6b3
+comparator.json sha256 1977a287c59da79aa5a2db2b44da9ea9e17c2963f034f2ec8547aa642b8f4c36
+
+Mathlib toolchain leanprover/lean4:v4.36.0
+8 package names, revisions and URLs agree with the Mathlib manifest
+No package shadows BH, Challenge or Solution
+50 targets including quotient primitives and kernel constants
+Export list matches Challenge
+Export list matches Solution
+
+PalomarSubmission validate_records
+{"checked_at": "2026-12-23T17:12:39Z", "records": [{"orcid": "0009-0002-7439-7066", "record_url": "https://orcid.org/0009-0002-7439-7066"}], "registry": "https://orcid.org", "schema_version": 1}

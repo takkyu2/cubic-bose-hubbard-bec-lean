@@ -1,0 +1,411 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Bose–Einstein Condensation, Superfluid Stiffness, and Optical Drude Weight in the Three-Dimensional Bose–Hubbard Model",
+    "description": "We prove uniform Bose–Einstein condensation (BEC), off-diagonal long-range order (ODLRO), superfluid stiffness, and a persistent optical Drude weight in the standard single-orbital soft-core Bose–Hubbard model H_phys = -t Σ_{⟨x,y⟩} (b_x† b_y + b_y† b_x) + (U/2) Σ_x n_x(n_x - 1) (t > 0) on every periodic simple cubic lattice (ℤ/ℓℤ)³ of integer side length ℓ ≥ 3 (parameterized in Lean by ℓ = L + 3). Working in the full canonical N-particle symmetric sector with no local occupation cutoff, no parity restriction on ℓ, and no half-filling or particle–hole symmetry, write ρ = N/ℓ³, g = U/t, and T = k_B T_phys/t. Throughout the uniform parameter wedge ℓ ≥ 3, 0 < ρ ≤ 2, 0 < g ≤ 2⁻²⁶, and 0 ≤ T ≤ 2⁻¹⁸ gρ (covering both the ground state T = 0 and strictly positive temperatures up to the upper endpoint), the zero-momentum condensate fraction q₀, every entry of the one-body density matrix γ⁽¹⁾_{xy} = ⟨b_x† b_y⟩, the superfluid stiffness Υ_{j,ℓ} = (ℓ²/ℓ³) F_phys''(0), and the two-sided optical Drude weight D_{j,ℓ} (normalized by Re σ = π dM in hopping units) satisfy q₀ ≥ 83/100, γ⁽¹⁾_{xy} ≥ 33ρ/50, and 2ρ ≥ D_{j,ℓ} ≥ Υ_{j,ℓ}/t ≥ 161ρ/100 for all sites x, y and axes j ∈ {0, 1, 2} (combining BH.quantitative with BH.responses), retaining over 80% of the zero-temperature ideal Bose gas condensate fraction, stiffness, and Drude weight (q₀ = 1, D = Υ/t = 2ρ) and 66% of uniform one-body coherence (γ⁽¹⁾_{xy} = ρ), together with the clean rational bounds 4/5, 3ρ/5, and 8ρ/5 used in BH.uniform_order and the thermodynamic limit theorems. The formalization also verifies the full symmetric-tensor isometry, bosonic ladder operators and canonical commutation relations, strict positivity of the canonical state and simplicity of the ground state, Peierls twist differentiability, the exact finite-temperature identity separating D_{j,ℓ} from Υ_{j,ℓ}/t via equal-energy current matrix elements (vanishing upon cooling to T = 0), the optical measure from linearized von Neumann dynamics, fixed-volume cooling, exact ideal Bose gas values at g = T = 0, and passage to the thermodynamic limit ℓ → ∞ both at any fixed target density r ∈ (0, 2] (via upward rounding N = ⌈rℓ³⌉) and at exact commensurate unit filling N = ℓ³ with fixed positive temperature T = g²/2 > 0, where every vague subsequential limit ν of the optical measures retains a zero-frequency Drude atom ν({0}) ≥ 8/5. The proof splits at the healing scale ℓ = 800 h (h = (gρ)⁻¹/²), combining Neumann-cube kinetic and canonical entropy bounds for small boxes with uniform local density caps, discrete-mesh path traces, multiscale marked-particle role exchanges with periodic Lipschitz detours, and divergence-free configuration-space circulations for large boxes. All seventeen comparison targets are formally proved from first principles in Lean 4.36.0 using only Lean's three standard axioms and are independently verified by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Bose–Einstein Condensation, Superfluid Stiffness, and Optical Drude Weight in the Three-Dimensional Bose–Hubbard Model",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained proof of uniform Bose–Einstein condensation, off-diagonal long-range order, superfluid stiffness, and optical Drude weight in the three-dimensional canonical Bose–Hubbard model across all integer side lengths ℓ ≥ 3, including exact unit filling at fixed positive temperature. Below the crossover length ℓ ≤ 800 h (where h = (gρ)⁻¹/²), kinetic-energy, entropy, and periodic-line resistance estimates close both bounds directly. Above the crossover, the argument combines canonical free-energy increments across particle-number sectors, uniform local density control in weak external fields, simultaneous exponential lower-tail bounds on separated particle reserves, discrete-mesh path traces with symmetric-power extraction, multiscale transverse displacements with Lipschitz detours around depleted regions, paired second-moment estimates for resampled marked paths, uniform midpoint replacement for the condensate fraction, and divergence-free configuration-space circulations inserted into a two-time curvature inequality for the superfluid stiffness. Zero-temperature cooling at fixed volume and vague compactification of the optical measures complete the thermodynamic and spectral statements. The complete mathematical roadmap is documented in docs/Proof.md."
+    },
+    {
+      "title": "Strong-coupling expansions for the pure and disordered Bose-Hubbard model",
+      "authors": [
+        "J. K. Freericks",
+        "H. Monien"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.53.2691",
+      "location": "Physical Review B 53, 2691–2700 (1996); arXiv:cond-mat/9508101v1, p. 2, equation (1)",
+      "note": "Background reference for the standard single-orbital soft-core Bose–Hubbard Hamiltonian. In the present formalization site disorder vanishes, nearest-neighbor hopping is uniform, and the particle number N is fixed (making the chemical-potential term constant). No expansion or result from this paper is assumed."
+    },
+    {
+      "title": "Drude weight in hard core Boson systems: possibility of a finite temperature ideal conductor",
+      "authors": [
+        "Gourab Majumder",
+        "Arti Garg"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.94.134508",
+      "location": "Physical Review B 94, 134508 (2016); arXiv:1602.03687v3, pp. 2–3, equations (3) and (6)",
+      "note": "Background reference for the distinction between static superfluid stiffness and the spatially uniform optical Drude weight in lattice boson systems. Here both quantities and their exact finite-temperature difference are derived directly for the soft-core canonical model in the two-sided convention Re σ = π dM; no numerical or analytical result from this paper is assumed."
+    },
+    {
+      "title": "Phase transitions in quantum spin systems with isotropic and nonisotropic interactions",
+      "authors": [
+        "Freeman J. Dyson",
+        "Elliott H. Lieb",
+        "Barry Simon"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01106729",
+      "location": "Journal of Statistical Physics 18, 335–383 (1978)",
+      "note": "Classical reflection-positivity and infrared-bound benchmark for three-dimensional hard-core lattice bosons at average half filling on even bipartite lattices. Unrestricted soft-core occupancy, unit filling, and odd side lengths lie outside that symmetry; no theorem from this paper is assumed."
+    },
+    {
+      "title": "Unpredictable paths and percolation",
+      "authors": [
+        "Itai Benjamini",
+        "Robin Pemantle",
+        "Yuval Peres"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1214/aop/1022855749",
+      "location": "Annals of Probability 26, 1198–1211 (1998), Theorem 1.3",
+      "note": "Probabilistic background for multiscale unpredictable paths used to control long-path overlaps. All finite-torus path ensembles here are constructed and bounded directly in Lean."
+    },
+    {
+      "title": "Proof of Bose condensation for weakly interacting lattice bosons",
+      "authors": [
+        "D. P. Sankovich"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1088/2399-6528/aae551",
+      "location": "Journal of Physics Communications 2, 105015 (2018)",
+      "note": "Grand-canonical weak-coupling study of condensation in soft-core lattice bosons via local Gaussian domination. Here all estimates are proved directly in a fixed canonical N-particle sector without assuming equivalence of ensembles."
+    },
+    {
+      "title": "Bose-Einstein condensation proved in the 3D Bose-Hubbard model at low filling and temperature for every on-site repulsion",
+      "authors": [
+        "D. Goel"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://hexagonmath.org/2612.04104v2",
+      "location": "Hexagon 2612.04104v2 (2026), Theorems A, A', and Corollary 8.1",
+      "note": "Preprint proving canonical BEC and a cell-averaged one-body bound uniformly for g ≥ g₀ at sufficiently low filling and side length above a threshold depending on filling and g₀, together with a grand-canonical condensate bound. There is overlap with our weak-repulsion regime at low filling; here we restrict to 0 < g ≤ 2⁻²⁶ and establish explicit pointwise ODLRO, superfluid stiffness, and optical Drude-weight bounds across 0 < N/V ≤ 2 (including exact unit filling N = V) for every integer ℓ ≥ 3. No result from this preprint is assumed."
+    },
+    {
+      "title": "Bose-Einstein condensation implies static superfluidity in the Bose-Hubbard model",
+      "authors": [
+        "I. D'Ambrosio"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://hexagonmath.org/2612.05908v2",
+      "location": "Hexagon 2612.05908v2 (2026), Theorem 2(a)",
+      "note": "Preprint deriving a positive lower limit for the static transverse stiffness in the grand-canonical Bose–Hubbard model from a grand-canonical condensation hypothesis. Here we prove both condensation and Peierls curvature directly at fixed N without assuming ensemble equivalence, and also prove the optical Drude weight. No result from this preprint is assumed."
+    },
+    {
+      "title": "A density-uniform condensate bound for dilute Bose gases",
+      "authors": [
+        "OpenAI"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/A-density-uniform-condensate-bound-for-dilute-Bose-gases-September-27-2026/paper.pdf",
+      "location": "OpenAI Math Release preprint (September 27, 2026), revision 231fff3d8465, Sections 3–10",
+      "note": "Methodological background for local reserve control, Lipschitz detours, cyclic role exchanges, and paired-path comparisons in dilute continuum Bose gases. Our large-box proof adapts related ideas to the discrete cubic lattice and constructs a pointwise divergence-free configuration-space current for the two-time variational stiffness bound; all estimates are proved self-contained in Lean with no external result assumed."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/square-xy-bec-lean",
+      "relationship": "other",
+      "note": "Companion Apache-2.0 formalization (Palomar entry PALOMAR-2026-12-19-000307) serving as a structural precedent for separating the independent model specification in Challenge.lean from the proof development in Solution.lean."
+    },
+    {
+      "id": "https://github.com/takkyu2/square-interchange-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization from which the local Lake interface diagnostic (scripts/Interface.lean) and source verification harness were adapted. All mathematical proofs in BH/ are independent and use only Mathlib."
+    },
+    {
+      "id": "https://github.com/takkyu2/kitaev-gap-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization whose single-pass Lake build and static registry verification workflow informed scripts/check.py and scripts/verify.sh. The mathematical results are independent."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs and verification scripts.",
+        "prompting_notes": "The author supplied the microscopic model, target theorem statements, analytical proof ingredients, and verification constraints (zero sorryAx in proofs, standard three axioms only, and dual-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All seventeen public target theorems in Solution.lean and their complete proof dependency closure under BH/ are proved, with no proof module importing Challenge.lean. Each of the seventeen independent theorem declarations in Challenge.lean contains one intentional sorry placeholder; these seventeen placeholders are excluded from the proof sorry counts.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "BH.nonvacuity",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.cubic_model",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.canonical",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.ground_state",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.one_body",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.peierls",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.responses",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.optics",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.linear_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.cooling",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.ideal",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.uniform_order",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.quantitative",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.density_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.unit_filling",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.unit_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.bulk_optical",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "The natural parameter L in Lean encodes the physical cubic side length ℓ = L + 3 ≥ 3, and the canonical Hamiltonian omits the constant chemical-potential term. The uniform finite-volume theorems hold for every integer side length ℓ ≥ 3 and every integer particle number N with 0 < ρ = N/ℓ³ ≤ 2, 0 < g = U/t ≤ 2⁻²⁶, and 0 ≤ T = k_B T_phys/t ≤ 2⁻¹⁸ gρ; the strengthened theorem BH.quantitative proves q₀ ≥ 83/100, γ⁽¹⁾_{xy} ≥ 33ρ/50, and Υ_{j,ℓ}/t ≥ 161ρ/100 on the same domain, which combines with BH.responses (2ρ ≥ D_{j,ℓ} ≥ Υ_{j,ℓ}/t) to give 2ρ ≥ D_{j,ℓ} ≥ Υ_{j,ℓ}/t ≥ 161ρ/100. In BH.density_limit, the particle number N = ⌈rℓ³⌉ rounds upward so that ρ → r from above while remaining admissible up to the upper temperature endpoint; BH.unit_filling, BH.unit_limit, and BH.bulk_optical fix exact unit filling N = ℓ³ and fixed positive temperature T = g²/2 > 0. Twist differentiation, optical boundary limits, and zero-temperature cooling are taken at fixed finite volume prior to the thermodynamic limit, while the bulk assertions use lower/upper limits and vague subsequential limits of optical measures. Critical temperatures, phase boundaries, uniqueness of the thermodynamic limit, pointwise zero-frequency limits of the regular part of the optical conductivity, and permutation cycle distributions lie outside the scope of this formalization."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified locally on macOS via scripts/verify.sh (a single clean two-worker build with full declaration, axiom, restatement, and interface audits) and scripts/compare.sh (Lake Comparator with both Lean's default kernel and con-ron --jobs=2 --verified), with both kernels accepting all seventeen comparison targets. These checks constitute a local self-assessment and do not constitute independent peer review. See docs/Verification.md for the protocol and measured records."
+  },
+  "alignment": {
+    "targets": [
+      "BH.nonvacuity",
+      "BH.cubic_model",
+      "BH.canonical",
+      "BH.ground_state",
+      "BH.one_body",
+      "BH.peierls",
+      "BH.responses",
+      "BH.optics",
+      "BH.linear_response",
+      "BH.cooling",
+      "BH.ideal",
+      "BH.uniform_order",
+      "BH.quantitative",
+      "BH.density_limit",
+      "BH.unit_filling",
+      "BH.unit_limit",
+      "BH.bulk_optical"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+Started 2026-12-23T10:19:58.057152Z
+Local external checker: con-ron --jobs=2 --verified
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+⚠ [18250/18252] Replayed Challenge
+warning: Challenge.lean:140:8: declaration uses `sorry`
+warning: Challenge.lean:148:8: declaration uses `sorry`
+warning: Challenge.lean:159:8: declaration uses `sorry`
+warning: Challenge.lean:167:8: declaration uses `sorry`
+warning: Challenge.lean:177:8: declaration uses `sorry`
+warning: Challenge.lean:187:8: declaration uses `sorry`
+warning: Challenge.lean:200:8: declaration uses `sorry`
+warning: Challenge.lean:210:8: declaration uses `sorry`
+warning: Challenge.lean:221:8: declaration uses `sorry`
+warning: Challenge.lean:232:8: declaration uses `sorry`
+warning: Challenge.lean:239:8: declaration uses `sorry`
+warning: Challenge.lean:245:8: declaration uses `sorry`
+warning: Challenge.lean:253:8: declaration uses `sorry`
+warning: Challenge.lean:259:8: declaration uses `sorry`
+warning: Challenge.lean:270:8: declaration uses `sorry`
+warning: Challenge.lean:279:8: declaration uses `sorry`
+warning: Challenge.lean:292:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, BH.nonvacuity, BH.cubic_model, BH.canonical, BH.ground_state, BH.one_body, BH.peierls, BH.responses, BH.optics, BH.linear_response, BH.cooling, BH.ideal, BH.uniform_order, BH.quantitative, BH.density_limit, BH.unit_filling, BH.unit_limit, BH.bulk_optical, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (18294 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, BH.nonvacuity, BH.cubic_model, BH.canonical, BH.ground_state, BH.one_body, BH.peierls, BH.responses, BH.optics, BH.linear_response, BH.cooling, BH.ideal, BH.uniform_order, BH.quantitative, BH.density_limit, BH.unit_filling, BH.unit_limit, BH.bulk_optical, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 65031 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+      945.43 real       427.76 user       128.82 sys
+          4758650880  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            14303732  page reclaims
+             2239367  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   3  signals received
+              342861  voluntary context switches
+             7225478  involuntary context switches
+            96416908  instructions retired
+            64797153  cycles elapsed
+             2245064  peak memory footprint
+compare.sh exit code: 0
+Finished 2026-12-23T10:35:43.507791Z
